@@ -1,0 +1,6 @@
+{
+  "name": "Unified Mail",
+  "description": "Distraction-free unified smart email client with built-in AI summarization, gesture controls, and automated inbox cleanup rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
